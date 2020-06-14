@@ -19,8 +19,8 @@ The item is the material that the CommandItem is made of. In the example in the 
 The name is what the display name of the item is. This is what shows when you hold the item. 
 
 ### Redeemable
-Whether or not the item will be taken when used.
-`true`: The item will be taken when the command is executed
+Whether or not the item will be taken when used.<br>
+`true`: The item will be taken when the command is executed<br>
 `false`: The item will remain in the player's inventory
 
 ### Lore
